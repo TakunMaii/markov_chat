@@ -1,0 +1,16 @@
+__pycache__/
+models/
+.DS_Store
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+ENV/
+
+# Local training data and generated artifacts
+traindata.txt
+*.json
